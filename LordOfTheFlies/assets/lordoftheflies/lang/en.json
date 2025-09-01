@@ -1,0 +1,14 @@
+{
+  "setting-rotcoderegexselector": "Regex Selector for Rot Codes",
+  "setting-rotcoderegexselector-desc": "Regex selector for item or block codes that will be considered rot",
+  "setting-flyspawnmintemperature": "Fly Spawn Min Temperature",
+  "setting-flyspawnmintemperature-desc": "Minimum temperature for fly spawns",
+  "setting-flyspawnmaxtemperature": "Fly Spawn Max Temperature",
+  "setting-flyspawnmaxtemperature-desc": "Maximum temperature for fly spawns",
+  "setting-maxextraflycloudcount": "Max Extra Fly Cloud Count",
+  "setting-maxextraflycloudcount-desc": "Maximum value of the extra allowed fly clouds from the vanilla cap",
+  "setting-maxflycloudspawnpersimtick": "Max Fly Cloud Spawn Per SimTick",
+  "setting-maxflycloudspawnpersimtick-desc": "Maximum number of fly cloud spawns per simulation tick",
+  "lordoftheflies:setting-minflycountpercloud": "Min Fly Count Per Cloud",
+  "lordoftheflies:setting-minflycountpercloud-desc": "Minimum fly count per cloud (keep relatively small, don't go crazy)"
+}

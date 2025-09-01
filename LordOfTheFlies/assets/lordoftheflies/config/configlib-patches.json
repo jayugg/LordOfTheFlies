@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "file": "LordOfTheFlies.json",
+  "patches": {},
+  "settings": [
+    {
+      "code": "RotCodeRegexSelector",
+      "ingui": "lordoftheflies:setting-rotcoderegexselector",
+      "type": "string",
+      "weight": 0.5,
+      "comment": "lordoftheflies:setting-rotcoderegexselector-desc",
+      "default": "@(game:rot)"
+    },
+    {
+      "code": "FlySpawnMinTemperature",
+      "ingui": "lordoftheflies:setting-flyspawnmintemperature",
+      "type": "float",
+      "weight": 0.49,
+      "comment": "lordoftheflies:setting-flyspawnmintemperature-desc",
+      "default": 10.0,
+      "range": { "min": -100, "max": 100 }
+    },
+    {
+      "code": "FlySpawnMaxTemperature",
+      "ingui": "lordoftheflies:setting-flyspawnmaxtemperature",
+      "type": "float",
+      "weight": 0.48,
+      "comment": "lordoftheflies:setting-flyspawnmaxtemperature-desc",
+      "default": 50.0,
+      "range": { "min": -100, "max": 100 }
+    },
+    {
+      "code": "MaxExtraFlyCloudCount",
+      "ingui": "lordoftheflies:setting-maxextraflycloudcount",
+      "int": "float",
+      "weight": 0.47,
+      "comment": "lordoftheflies:setting-maxextraflycloudcount-desc",
+      "default": 200,
+      "range": { "min": 0, "max": 1000 }
+    },
+    {
+      "code": "MaxFlyCloudSpawnPerSimTick",
+      "ingui": "lordoftheflies:setting-maxflycloudspawnpersimtick",
+      "int": "float",
+      "weight": 0.46,
+      "comment": "lordoftheflies:setting-maxflycloudspawnpersimtick-desc",
+      "default": 6,
+      "range": { "min": 1, "max": 100 }
+    },
+    {
+      "code": "MinFlyCountPerCloud",
+      "ingui": "lordoftheflies:setting-minflycountpercloud",
+      "int": "float",
+      "weight": 0.45,
+      "comment": "lordoftheflies:setting-minflycountpercloud-desc",
+      "default": 10,
+      "range": { "min": 1, "max": 100 }
+    }
+  ],
+  "formatting": [
+    { "type": "separator", "title": "Client Config", "weight": 1 }
+  ]
+}

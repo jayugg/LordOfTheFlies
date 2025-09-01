@@ -1,0 +1,10 @@
+{
+  "type": "code",
+  "modid": "lordoftheflies",
+  "name": "Lord Of The Flies",
+  "side": "client",
+  "authors": [ "jayu" ],
+  "description": "Client side only. A cloud of flies will spawn near any container with rot inside.",
+  "version": "1.0.0",
+  "dependencies": { "game": "" }
+}
