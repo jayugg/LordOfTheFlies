@@ -5,6 +5,6 @@
   "side": "client",
   "authors": [ "jayu" ],
   "description": "Client side only. A cloud of flies will spawn near any container with rot inside.",
-  "version": "1.0.0",
+  "version": "1.0.0-dev.120",
   "dependencies": { "game": "" }
 }
